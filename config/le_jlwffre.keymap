@@ -136,7 +136,7 @@
             &kp GRAVE &kp LS(GRAVE) &kp DQT &kp PIPE  &kp AMPS           &kp S   &kp U &kp EXCLAMATION &kp O &kp F12
         //├──────────┼──────────┼──────────┼──────────┼──────────┤      ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│  ä       │  $       │ '        │  =       │  (       │      │  )       │  _       │  @       │  {       │  }       │
-            &kp A &kp DOLLAR &kp APOS  &kp EQUAL     &kp LPAR        &kp RPAR     &kp UNDER  &kp AT  &kp LS(LEFT_BRACKET) &kp LS(RIGHT_BRACKET)
+            &umlaut_a  &kp DOLLAR &kp APOS  &kp EQUAL     &kp LPAR        &kp RPAR     &kp UNDER  &kp AT  &kp LS(LEFT_BRACKET) &kp LS(RIGHT_BRACKET)
         //├──────────┼──────────┼──────────┼──────────┼──────────┤      ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│  ^       │ #        │  *       │  +       │ [        │      │  ]       │   -      │ %        │          │ \        │
             &kp CARET &kp HASH &kp STAR &kp PLUS &kp LEFT_BRACKET    &kp RIGHT_BRACKET &kp MINUS &kp PERCENT &none &kp BACKSLASH
