@@ -99,6 +99,15 @@
              <&macro_tap &kp S>,
              <&macro_release &kp LALT>;
         };
+	umlaut_a: umlaut_a {
+           compatible = "zmk,behavior-macro";
+	   #binding-cells = <0>;
+	   bindings =
+             <&macro_press &kp LALT>,
+             <&macro_tap &kp U>,
+             <&macro_release &kp LALT>,
+             <&macro_tap &kp A>;
+	};
     };
 
     keymap {
