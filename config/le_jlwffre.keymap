@@ -91,14 +91,6 @@
               <&macro_param_1to2>,
               <&as_ht MACRO_PLACEHOLDER MACRO_PLACEHOLDER>;
         };
-	sharp_s: sharp_s {
-            compatible = "zmk,behaviour-macro";
-            #binding-cells = <1>;
-            bindings =
-              <&macro_press &kp LALT>,
-              <&macro_tap &kp S>,
-              <&macro_release &kp LALT>;
-	};
     };
 
     keymap {
@@ -124,7 +116,7 @@
             bindings = <
         //╭──────────┬──────────┬──────────┬──────────┬──────────╮      ╭──────────┬──────────┬──────────┬──────────┬──────────╮
         //│  ~       │  `       │  "       │    |     │    &     │      │  ß       │ ü        │ !        │  ö       │  F12     │
-            &kp GRAVE &kp LS(GRAVE) &kp DQT &kp PIPE  &kp AMPS           &sharp_s   &kp U &kp EXCLAMATION &kp O &kp F12
+            &kp GRAVE &kp LS(GRAVE) &kp DQT &kp PIPE  &kp AMPS           &kp S   &kp U &kp EXCLAMATION &kp O &kp F12
         //├──────────┼──────────┼──────────┼──────────┼──────────┤      ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│  ä       │  $       │ '        │  =       │  (       │      │  )       │  _       │  @       │  {       │  }       │
             &kp A &kp DOLLAR &kp APOS  &kp EQUAL     &kp LPAR        &kp RPAR     &kp UNDER  &kp AT  &kp LS(LEFT_BRACKET) &kp LS(RIGHT_BRACKET)
