@@ -7,12 +7,12 @@ layers:
   - '"'
   - '|'
   - '&'
-  - AltGr+S
-  - AltGr+U
+  - '&sharp_s'
+  - '&umlaut(U)'
   - '!'
-  - AltGr+O
+  - '&umlaut(O)'
   - F12
-  - AltGr+A
+  - '&umlaut(A)'
   - $
   - ''''
   - '='
