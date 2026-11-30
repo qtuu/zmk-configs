@@ -7,7 +7,7 @@ layers:
   - '"'
   - '|'
   - '&'
-  - S
+  - '&sharp_s'
   - '&umlaut_u'
   - '!'
   - '&umlaut_o'
