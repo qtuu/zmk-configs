@@ -8,9 +8,9 @@ layers:
   - '|'
   - '&'
   - S
-  - U
+  - '&umlaut_u'
   - '!'
-  - O
+  - '&umlaut_o'
   - F12
   - '&umlaut_a'
   - $
