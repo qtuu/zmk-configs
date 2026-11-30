@@ -91,6 +91,14 @@
               <&macro_param_1to2>,
               <&as_ht MACRO_PLACEHOLDER MACRO_PLACEHOLDER>;
         };
+        sharp_s: sharp_s {
+           compatible = "zmk,behavior-macro";
+	   #binding-cells = <0>;
+	   bindings =
+             <&macro_press &kp LALT>,
+             <&macro_tap &kp S>,
+             <&macro_release &kp LALT>;
+        };
     };
 
     keymap {
