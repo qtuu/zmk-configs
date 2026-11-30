@@ -151,7 +151,7 @@
             bindings = <
         //╭──────────┬──────────┬──────────┬──────────┬──────────╮      ╭──────────┬──────────┬──────────┬──────────┬──────────╮
         //│  ~       │  `       │  "       │    |     │    &     │      │  ß       │ ü        │ !        │  ö       │  F12     │
-            &kp GRAVE &kp LS(GRAVE) &kp DQT &kp PIPE  &kp AMPS           &kp S   &umlaut_u &kp EXCLAMATION &umlaut_o &kp F12
+            &kp GRAVE &kp LS(GRAVE) &kp DQT &kp PIPE  &kp AMPS           &sharp_s   &umlaut_u &kp EXCLAMATION &umlaut_o &kp F12
         //├──────────┼──────────┼──────────┼──────────┼──────────┤      ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│  ä       │  $       │ '        │  =       │  (       │      │  )       │  _       │  @       │  {       │  }       │
             &umlaut_a  &kp DOLLAR &kp APOS  &kp EQUAL     &kp LPAR        &kp RPAR     &kp UNDER  &kp AT  &kp LS(LEFT_BRACKET) &kp LS(RIGHT_BRACKET)
