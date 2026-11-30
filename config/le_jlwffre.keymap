@@ -91,6 +91,27 @@
               <&macro_param_1to2>,
               <&as_ht MACRO_PLACEHOLDER MACRO_PLACEHOLDER>;
         };
+	sharp_s: sharp_s {
+		compatible = "zmk,behaviour-macro";
+		#binding-cells = <0>;
+		bindings =
+			<&macro_press &kp LALT>,
+			<&macro_tap &kp S>,
+			<&macro_release &kp LALT>;
+	};
+	umlaut: umlaut {
+		compatible: "zmk,behavior-macro-one-param";
+		#binding-cells = <1>;
+		wait-ms = <40>;
+		tap-ms = <40>;
+		bindings =
+			<&macro_press &kp LALT>,
+			<&macro_tap &kp U>,
+			<&macro_release &kp LALT>,
+			<&macro_tap>,
+	                <&macro_param_1to1>,
+		        <&kp MACRO_PLACEHOLDER>;
+	};
     };
 
     keymap {
@@ -116,10 +137,10 @@
             bindings = <
         //╭──────────┬──────────┬──────────┬──────────┬──────────╮      ╭──────────┬──────────┬──────────┬──────────┬──────────╮
         //│  ~       │  `       │  "       │    |     │    &     │      │  ß       │ ü        │ !        │  ö       │  F12     │
-            &kp GRAVE &kp LS(GRAVE) &kp DQT &kp PIPE  &kp AMPS          &kp RA(S)   &kp RA(U)   &kp EXCLAMATION &kp RA(O) &kp F12
+            &kp GRAVE &kp LS(GRAVE) &kp DQT &kp PIPE  &kp AMPS           &sharp_s   &umlaut(U) &kp EXCLAMATION &umlaut(O) &kp F12
         //├──────────┼──────────┼──────────┼──────────┼──────────┤      ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│  ä       │  $       │ '        │  =       │  (       │      │  )       │  _       │  @       │  {       │  }       │
-            &kp RA(A) &kp DOLLAR &kp APOS  &kp EQUAL     &kp LPAR        &kp RPAR     &kp UNDER  &kp AT  &kp LS(LEFT_BRACKET) &kp LS(RIGHT_BRACKET)
+            &umlaut(A) &kp DOLLAR &kp APOS  &kp EQUAL     &kp LPAR        &kp RPAR     &kp UNDER  &kp AT  &kp LS(LEFT_BRACKET) &kp LS(RIGHT_BRACKET)
         //├──────────┼──────────┼──────────┼──────────┼──────────┤      ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│  ^       │ #        │  *       │  +       │ [        │      │  ]       │   -      │ %        │          │ \        │
             &kp CARET &kp HASH &kp STAR &kp PLUS &kp LEFT_BRACKET    &kp RIGHT_BRACKET &kp MINUS &kp PERCENT &none &kp BACKSLASH
