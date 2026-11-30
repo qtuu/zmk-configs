@@ -93,7 +93,7 @@
         };
 	sharp_s: sharp_s {
             compatible = "zmk,behaviour-macro";
-            #binding-cells = <0>;
+            #binding-cells = <1>;
             bindings =
               <&macro_press &kp LALT>,
               <&macro_tap &kp S>,
