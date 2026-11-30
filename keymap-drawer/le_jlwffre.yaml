@@ -8,11 +8,11 @@ layers:
   - '|'
   - '&'
   - '&sharp_s'
-  - '&umlaut(U)'
+  - U
   - '!'
-  - '&umlaut(O)'
+  - O
   - F12
-  - '&umlaut(A)'
+  - A
   - $
   - ''''
   - '='
